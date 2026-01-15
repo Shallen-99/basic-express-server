@@ -1,0 +1,8 @@
+1.What is the difference between res.send() and res.sendFile()? When would you use one over the other?
+res.send() sends data directly in the response and res.sendFile() sends a file from the file system
+
+2.Why is the path module necessary when serving files? What could go wrong if you just used a relative path like 'public/index.html'?
+The path module is necessary because it can break because relative paths depend on where Node is run from, not where the file is located.
+
+3.How would you add a third page (e.g., a menu page) to this server? What steps would you take?
+Creating a new file inside of my public directory and creatig a route inside of my server.js file
